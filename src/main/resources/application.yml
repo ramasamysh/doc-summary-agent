@@ -1,0 +1,15 @@
+server:
+  port: 8080
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 20MB
+
+langchain4j:
+  anthropic:
+    chat-model:
+      api-key: ${ANTHROPIC_API_KEY}
+      model-name: claude-sonnet-4-20250514
+      temperature: 0.2
+      log-requests: true
+      log-responses: true
